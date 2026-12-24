@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lixunemail-svg/livefaceswapai-mcp",
+  "title": "LiveFaceSwapAI",
+  "description": "Remote MCP server for LiveFaceSwapAI (livefaceswapai.app): browse live webcam face swap & Vidu S3 AI video call presets, check live model credit rates and pricing, and fetch virtual-camera setup guides.",
+  "version": "1.0.0",
+  "websiteUrl": "https://livefaceswapai.app/mcp",
+  "repository": {
+    "url": "https://github.com/lixunemail-svg/livefaceswapai-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://livefaceswapai.app/api/mcp"
+    }
+  ]
+}
